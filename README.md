@@ -5,6 +5,11 @@ Rahman, Monzilur, Chi Liu, Dimitre G. Ouzounov, and Chris Xu. "Three photon micr
 
 https://www.biorxiv.org/content/10.64898/2026.04.06.716666v1
 
+## License
+
+This project is licensed under the GNU General Public License v2.0 (GPL-2.0).
+See the [LICENSE](LICENSE) file for the full license text.
+
 ---
 
 ## Overview
